@@ -1,5 +1,8 @@
 # HotfixUpdater
 
+> [!CAUTION]
+> Jailbreaking [no longer uses](https://kindlemodding.org/jailbreaking/index.html) a Hotfix ([migration](https://kindlemodding.org/jailbreaking/faq/migration.html)). As such, this repository has been archived.
+
 > [!NOTE]
 > HotfixUpdater v1 Is Out!
 
